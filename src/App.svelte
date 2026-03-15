@@ -1,7 +1,7 @@
 <script>
-  import HeaderText from "./lib/HeaderText.svelte";
+  import UserAuth from "./lib/auth/UserAuth.svelte";
 </script>
 
 <section id="center">
-  <HeaderText>Brown Boy Service</HeaderText>
+  <UserAuth />
 </section>
