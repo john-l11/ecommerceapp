@@ -8,13 +8,13 @@
   const routes = [
     { path: "/", component: Home },
     { path: "/login", component: Login },
-    // { path: "*", component: NotFound },
+    //{ path: "*", component: NotFound },
   ];
 </script>
 
 <section id="center">
   <NavBar />
-  <div class="mt-5.5">
+  <div class="mt-13">
     <Router {routes} />
   </div>
 </section>

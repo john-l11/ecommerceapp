@@ -6,7 +6,7 @@
 </script>
 
 <div
-  class="h-auto w-screen top-0
+  class="h-13 w-screen top-0
       fixed z-50
       text-xl p-0.5 flex
       bg-linear-90 from-gray-600 via-gray-700 to-gray-800"
