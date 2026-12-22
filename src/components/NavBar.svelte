@@ -2,6 +2,7 @@
   const menus = [
     { label: "home", path: "/" },
     { label: "login", path: "/login" },
+    { label: "browse", path: "/shop" }
   ];
 </script>
 

@@ -4,10 +4,12 @@
   import Home from "./routes/Home.svelte";
   import Login from "./routes/Login.svelte";
   import NotFound from "./routes/NotFound.svelte";
+  import Shop from "./routes/Shop.svelte";
 
   const routes = [
     { path: "/", component: Home },
     { path: "/login", component: Login },
+    { path: "/shop", component: Shop },
     //{ path: "*", component: NotFound },
   ];
 </script>

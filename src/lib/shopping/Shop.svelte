@@ -1,4 +1,5 @@
 <script lang="ts">
+    import HeaderText from "../../components/HeaderText.svelte";
 
 type Products = {
   name: String
@@ -8,6 +9,7 @@ type Products = {
 }
 
 const products: Products[] = []
+const featuredProducts: Products[] = []
 
 /**
  * This function will be used to gather all the products that are stored in the
@@ -24,9 +26,17 @@ function getProducts () {
 </script>
 
 <div>
-  {#each products as product}
-    <div>
+<HeaderText>Featured Items</HeaderText>
+<!-- This section will be used to test creating a carousel for featured items -->
+{#each featuredProducts as fProd}
+  <div>
+    
+  </div>
+{/each}
+<HeaderText>Browsing section</HeaderText>
+{#each products as product}
+  <div>
 
-    </div>
-  {/each}
+  </div>
+{/each}
 </div>
