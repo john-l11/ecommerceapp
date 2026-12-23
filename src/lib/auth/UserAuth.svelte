@@ -3,9 +3,12 @@
   import InputField from "../../components/InputField.svelte";
   import PasswordField from "../../components/PasswordField.svelte";
   import Button from "../../components/Button.svelte";
+
+
 </script>
 
 <div class="h-screen w-screen grid grid-cols-2">
+<!-- TODO: Add all the buttons that will use the oauth created in the backend -->
   <div class="w-full h-full"></div>
   <div
     class="w-auto h-full text-center p-5 flex flex-col
